@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.11.9 on darwin)" generated="2026-12-29T15:23:18.161870" rpa="false" schemaversion="5">
+<suite id="s1" name="Busca" source="/Users/thaynanascimento/Projeto/panela-cheia-e2e-mobile/tests/busca.robot">
+<test id="s1-t1" name="Buscar prato com peixe" line="8">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-29T15:23:18.338066" level="INFO">Teste iniciado</msg>
+<arg>Teste iniciado</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-29T15:23:18.337931" elapsed="0.000169"/>
+</kw>
+<status status="PASS" start="2026-12-29T15:23:18.337488" elapsed="0.000679"/>
+</test>
+<status status="PASS" start="2026-12-29T15:23:18.162500" elapsed="0.175812"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Busca" id="s1" pass="1" fail="0" skip="0">Busca</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-12-29T15:23:18.337239" level="WARN">Imported resource file '/Users/thaynanascimento/Projeto/panela-cheia-e2e-mobile/resources/login.resource' is empty.</msg>
+</errors>
+</robot>

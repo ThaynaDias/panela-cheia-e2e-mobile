@@ -1,0 +1,35 @@
+name: Testes mobile
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências do Robot
+        run: ____
+
+      - name: Subir o Appium
+        run: ____
+
+      - name: Subir emulador e rodar os testes
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 31
+          script: ____
+
+      - name: Guardar relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorios
+          path: results/
