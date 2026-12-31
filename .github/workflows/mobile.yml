@@ -30,18 +30,46 @@ jobs:
           appium driver install uiautomator2
           appium &
           curl --retry 20 --retry-delay 2 --retry-connrefused http://localhost:4723/status
+     
+      - name: Baixar o código do panela-cheia
+        uses: actions/checkout@v4
+        with:
+          repository: thaynadias/panela-cheia
+          path: app
+
+      - name: Instalar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar Java
+        uses: actions/setup-java@v4
+        with:
+          java-version: 17
+          distribution: temurin
+
+      - name: Gerar o APK
+        working-directory: app/mobile
+        run: |
+              npm ci
+              npx expo prebuild --platform android
+              cd android && ./gradlew assembleRelease
 
       - name: Subir emulador e rodar os testes
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 31
-          script: robot --outputdir results tests/
+          script: |
+            adb install app/mobile/android/app/build/outputs/apk/release/app-release.apk
+            robot --outputdir results tests/
           target: google_apis
           arch: x86_64
-
+          
       - name: Guardar relatórios
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: relatorios
           path: results/
+
+        
