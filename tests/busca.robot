@@ -20,3 +20,4 @@ Buscar sem resultado
         Wait Until Element Is Visible    accessibility_id=cardapio-vazio   timeout=10s
         Page Should Contain Text  Nenhum prato encontrado.
         Page Should Not Contain Element  accessibility_id=prato-3-nome
+
