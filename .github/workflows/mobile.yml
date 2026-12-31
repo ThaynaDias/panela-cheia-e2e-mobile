@@ -16,20 +16,17 @@ jobs:
           python-version: "3.11"
 
       - name: Instalar dependências do Robot
-        run: ____
+        run: pip install -r requirements.txt
 
       - name: Subir o Appium
-        run: ____
+        run: |
+          npm install -g appium
+          appium driver install uiautomator2
+          appium &
+          curl --retry 20 --retry-delay 2 --retry-connrefused http://localhost:4723/status
 
       - name: Subir emulador e rodar os testes
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 31
-          script: ____
-
-      - name: Guardar relatórios
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: relatorios
-          path: results/
+          script: robot --outputdir results tests/
