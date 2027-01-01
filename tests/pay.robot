@@ -1,67 +1,53 @@
-Add item no carrinho 
+*** Settings ***
+Library     AppiumLibrary
+Resource    ../resources/login.resource
+Resource    ../resources/cardapio.resource
+Resource    ../resources/address.resource
+Test Setup      Open Application    http://localhost:4723    platformName=Android    deviceName=emulator-5554    automationName=UiAutomator2    appPackage=com.panelacheia.app    appActivity=.MainActivity
+Test Teardown   Close Application
 
-dado que tenho email e senha validos
-e coloco no primiero item
-e clico em adicionar 
-e clico em carrinho 
-entao o item aparece no carrinho
+*** Test Cases ***
+Finalizar pedido com Pix
+    Fazer login
+    Adicionar item
+    Element Text Should Be    accessibility_id=topo-carrinho-quantidade    1
+    Click Element    accessibility_id=topo-carrinho
+    Element Text Should Be           accessibility_id=carrinho-item-1-nome    Baião de dois
+    Click Element    accessibility_id=carrinho-finalizar
+    Adicionar address
+    Click Element    accessibility_id=checkout-pagamento-pix
+    Rolar ate o botao confirmar
+    Click Element    accessibility_id=checkout-confirmar
+    Wait Until Page Contains    Pedido confirmado!     timeout=15s 
 
-remover item no carrinho 
+Finalizar pedido com Cartao
+    Fazer login
+    Adicionar item
+    Element Text Should Be    accessibility_id=topo-carrinho-quantidade    1
+    Click Element    accessibility_id=topo-carrinho
+    Element Text Should Be           accessibility_id=carrinho-item-1-nome    Baião de dois
+    Click Element    accessibility_id=carrinho-finalizar
+    Adicionar address
+    Click Element    accessibility_id=checkout-pagamento-cartao
+    Rolar ate o botao confirmar
+    Click Element    accessibility_id=checkout-confirmar
+    Wait Until Page Contains    Pedido confirmado!     timeout=15s 
 
-dado que tenho email e senha validos
-e coloco no primiero item
-e clico em adicionar 
-e clico em carrinho 
-e clico em remover item
-entao o item deve diminuir ou desaparecer do carrinho
+Finalizar pedido com dinheiro
+    Fazer login
+    Adicionar item
+    Element Text Should Be    accessibility_id=topo-carrinho-quantidade    1
+    Click Element    accessibility_id=topo-carrinho
+    Element Text Should Be           accessibility_id=carrinho-item-1-nome    Baião de dois
+    Click Element    accessibility_id=carrinho-finalizar
+    Adicionar address
+    Click Element    accessibility_id=checkout-pagamento-dinheiro
+    Rolar ate o botao confirmar
+    Wait Until Element Is Visible    accessibility_id=checkout-confirmar    timeout=10s
+    Click Element    accessibility_id=checkout-confirmar
+    Capture Page Screenshot
+    Wait Until Page Contains    Pedido confirmado!     timeout=10s    
 
-
-applica o cupom 
-
-dado que tenho item adicionado noc arrinho
-e aplico um cupom valido 
-entao aparecera o desconto no valor total 
-
-
-aplicar cupom invalido 
-
-dado que tenho item adicionado noc arrinho
-e aplico um cupom invalido 
-entao aparecera uma mensagme de erro 
-
-finalizar pedido com pix
-
-daod que eu addicion endereco todo valido 
-e clico em pagmento pix 
-e clico em confimar pedido 
-entao parecer mensagem de sucesso 
-
-finalizar pedido com cartao
-
-daod que eu addicion endereco todo valido 
-e clico em pagmento cartao 
-e clico em confimar pedido 
-entao parecer mensagem de sucesso 
-
-finalizar pedido com dinehiro
-
-daod que eu addicion endereco todo valido 
-e clico em pagmento dinehiro 
-e clico em confimar pedido 
-entao parecer mensagem de sucesso 
-
-finalizar pedido com cupom 
-
-daod que eu addicion endereco todo valido ja com cupom
-e clico em pagmento dinehiro 
-e clico em confimar pedido 
-entao parecer mensagem de sucesso com desconto
-
-cep vazio
-
-daod que eu addicion cep invalido 
-e clico em confimar pedido 
-entao parecer mensagem de erro 
 
 
 
