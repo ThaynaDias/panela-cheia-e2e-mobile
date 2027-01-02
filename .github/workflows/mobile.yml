@@ -68,6 +68,7 @@ jobs:
           api-level: 31
           script: |
             adb install app/mobile/android/app/build/outputs/apk/release/app-release.apk
+            adb shell wm size 1080x2280
             robot --outputdir results tests/
           target: google_apis
           arch: x86_64
