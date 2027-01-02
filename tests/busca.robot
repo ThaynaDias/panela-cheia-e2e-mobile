@@ -10,7 +10,7 @@ Buscar prato com peixe retorna o prato certo
     Input Text       accessibility_id=cardapio-busca          peixe
     Click Element    accessibility_id=cardapio-botao-buscar
     Wait Until Element Is Visible    accessibility_id=prato-3-nome    timeout=10s
-    Element Text Should Be           accessibility_id=prato-3-nome    Peixe ao molho de coco
+    Element Text Should Be           accessibility_id=prato-3-nome    ${ITEM2}
     Page Should Not Contain Element  accessibility_id=prato-2-nome
 
 Buscar sem resultado 
@@ -18,6 +18,6 @@ Buscar sem resultado
         Input Text       accessibility_id=cardapio-busca          cadeira
         Click Element    accessibility_id=cardapio-botao-buscar
         Wait Until Element Is Visible    accessibility_id=cardapio-vazio   timeout=10s
-        Page Should Contain Text  Nenhum prato encontrado.
+        Page Should Contain Text  ${MENSAGEM_NENHUM_PRATO_ENCONTRADO}
         Page Should Not Contain Element  accessibility_id=prato-3-nome
 
