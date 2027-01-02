@@ -8,6 +8,7 @@ Test Teardown   Close Application
 
 *** Test Cases ***
 Finalizar pedido com Pix
+    [Tags]    smoke
     Ir ate o checkout
     Adicionar address
     Click Element    accessibility_id=checkout-pagamento-pix
