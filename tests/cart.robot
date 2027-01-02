@@ -41,6 +41,6 @@ Adicionar cupom invalido no carrinho
     Element Text Should Be           accessibility_id=carrinho-item-1-nome    ${ITEM1}
     Input Text       accessibility_id=carrinho-cupom        ${CUPOM_INVALIDO}
     Click Element    accessibility_id=carrinho-aplicar-cupom 
-    Page Should Contain Text  ${MESSAGEM_CUPOM_INVALIDO}
+    Page Should Contain Text  ${MENSAGEM_CUPOM_INVALIDO}
 
     

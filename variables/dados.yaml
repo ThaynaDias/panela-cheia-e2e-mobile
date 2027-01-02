@@ -8,7 +8,7 @@ ITEM1: Baião de dois
 ITEM2: Peixe ao molho de coco
 
 MENSAGEM_SUCESSO_CARRINHO_VAZIO: Seu carrinho está vazio.
-MESSAGEM_CUPOM_INVALIDO: Cupom inválido.
+MENSAGEM_CUPOM_INVALIDO: Cupom inválido.
 MENSAGEM_SUCESSO_CUPOM_APLICADO: "Cupom PANELA10 aplicado: 10% de desconto nos itens."
 
 MENSAGEM_NENHUM_PRATO_ENCONTRADO: Nenhum prato encontrado.
