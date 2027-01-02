@@ -1,0 +1,29 @@
+SEL_LOGIN_EMAIL: accessibility_id=login-email
+SEL_LOGIN_SENHA: accessibility_id=login-senha
+SEL_LOGIN_BOTAO_ENTRAR: accessibility_id=login-botao-entrar
+SEL_LOGIN_ERRO: accessibility_id=login-erro
+
+SEL_CARDAPIO_BUSCA: accessibility_id=cardapio-busca
+SEL_CARDAPIO_BOTAO_BUSCAR: accessibility_id=cardapio-botao-buscar
+SEL_CARDAPIO_VAZIO: accessibility_id=cardapio-vazio
+SEL_PRATO_1_ADICIONAR: accessibility_id=prato-1-adicionar
+SEL_PRATO_2_NOME: accessibility_id=prato-2-nome
+SEL_PRATO_3_NOME: accessibility_id=prato-3-nome
+
+SEL_TOPO_CARRINHO: accessibility_id=topo-carrinho
+SEL_TOPO_CARRINHO_QUANTIDADE: accessibility_id=topo-carrinho-quantidade
+SEL_CARRINHO_ITEM_1_NOME: accessibility_id=carrinho-item-1-nome
+SEL_CARRINHO_ITEM_1_DIMINUIR: accessibility_id=carrinho-item-1-diminuir
+SEL_CARRINHO_CUPOM: accessibility_id=carrinho-cupom
+SEL_CARRINHO_APLICAR_CUPOM: accessibility_id=carrinho-aplicar-cupom
+SEL_CARRINHO_FINALIZAR: accessibility_id=carrinho-finalizar
+
+SEL_CHECKOUT_CEP: accessibility_id=checkout-cep
+SEL_CHECKOUT_RUA: accessibility_id=checkout-rua
+SEL_CHECKOUT_NUMERO: accessibility_id=checkout-numero
+SEL_CHECKOUT_BAIRRO: accessibility_id=checkout-bairro
+SEL_CHECKOUT_CIDADE: accessibility_id=checkout-cidade
+SEL_CHECKOUT_PAGAMENTO_PIX: accessibility_id=checkout-pagamento-pix
+SEL_CHECKOUT_PAGAMENTO_CARTAO: accessibility_id=checkout-pagamento-cartao
+SEL_CHECKOUT_PAGAMENTO_DINHEIRO: accessibility_id=checkout-pagamento-dinheiro
+SEL_CHECKOUT_CONFIRMAR: accessibility_id=checkout-confirmar

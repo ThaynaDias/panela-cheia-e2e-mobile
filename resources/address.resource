@@ -1,14 +1,15 @@
 *** Settings ***
 Library     AppiumLibrary
 Variables   ../variables/dados.yaml
+Variables   ../variables/seletores.yaml
 
 *** Keywords ***
 Adicionar address
-    Input Text    accessibility_id=checkout-cep       ${CEP}
-    Input Text    accessibility_id=checkout-rua       ${RUA}
-    Input Text    accessibility_id=checkout-numero    ${NUMERO}
-    Input Text    accessibility_id=checkout-bairro    ${BAIRRO}
-    Input Text    accessibility_id=checkout-cidade    ${CIDADE}
+    Input Text    ${SEL_CHECKOUT_CEP}       ${CEP}
+    Input Text    ${SEL_CHECKOUT_RUA}       ${RUA}
+    Input Text    ${SEL_CHECKOUT_NUMERO}    ${NUMERO}
+    Input Text    ${SEL_CHECKOUT_BAIRRO}    ${BAIRRO}
+    Input Text    ${SEL_CHECKOUT_CIDADE}    ${CIDADE}
 
 Rolar ate o botao confirmar
     FOR    ${tentativa}    IN RANGE    2
