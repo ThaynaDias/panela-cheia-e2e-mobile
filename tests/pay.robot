@@ -27,11 +27,12 @@ Finalizar pedido com Cartao
     Click Element    accessibility_id=topo-carrinho
     Element Text Should Be           accessibility_id=carrinho-item-1-nome    ${ITEM1}
     Click Element    accessibility_id=carrinho-finalizar
+    Wait Until Element Is Visible    accessibility_id=checkout-cep    timeout=15s
     Adicionar address
     Click Element    accessibility_id=checkout-pagamento-cartao
     Rolar ate o botao confirmar
     Click Element    accessibility_id=checkout-confirmar
-    Wait Until Page Contains    ${MENSAGEM_PEDIDO_CONFIRMADO}     timeout=15s 
+    Wait Until Page Contains    ${MENSAGEM_PEDIDO_CONFIRMADO}     timeout=15s
 
 Finalizar pedido com dinheiro
     Fazer login
