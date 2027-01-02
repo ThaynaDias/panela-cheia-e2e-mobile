@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.11.9 on darwin)" generated="2027-01-02T01:10:46.249767" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="/Users/thaynanascimento/Projeto/panela-cheia-e2e-mobile/tests">
+<suite id="s1-s1" name="Exemplo Setup" source="/Users/thaynanascimento/Projeto/panela-cheia-e2e-mobile/tests/exemplo_setup.robot">
+<test id="s1-s1-t1" name="Pedido simples" line="13">
+<kw name="Open Application" owner="AppiumLibrary" type="SETUP">
+<arg>http://localhost:4723</arg>
+<arg>platformName=Android</arg>
+<arg>deviceName=emulator-5554</arg>
+<arg>automationName=UiAutomator2</arg>
+<arg>appPackage=com.panelacheia.app</arg>
+<arg>appActivity=.MainActivity</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2027-01-02T01:10:46.536804" elapsed="2.161987"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2027-01-02T01:10:48.699197" level="INFO">corpo do teste</msg>
+<arg>corpo do teste</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2027-01-02T01:10:48.699020" elapsed="0.000204"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<arg>accessibility_id=login-botao-entrar</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2027-01-02T01:10:48.699300" elapsed="0.717031"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary" type="TEARDOWN">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2027-01-02T01:10:49.416566" elapsed="0.235940"/>
+</kw>
+<tag>smoke</tag>
+<status status="PASS" start="2027-01-02T01:10:46.536307" elapsed="3.116283"/>
+</test>
+<status status="PASS" start="2027-01-02T01:10:46.271498" elapsed="3.381333"/>
+</suite>
+<status status="PASS" start="2027-01-02T01:10:46.250428" elapsed="3.402597"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="1" fail="0" skip="0">Tests</stat>
+<stat name="Exemplo Setup" id="s1-s1" pass="1" fail="0" skip="0">Tests.Exemplo Setup</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

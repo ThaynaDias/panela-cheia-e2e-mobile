@@ -1,5 +1,6 @@
 *** Settings ***
 Library     AppiumLibrary
+Resource    ../resources/cardapio.resource
 Variables   ../variables/dados.yaml
 
 *** Keywords ***
